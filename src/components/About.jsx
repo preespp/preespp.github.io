@@ -36,7 +36,7 @@ const About = () => {
       <motion.p
         variants={fadeIn('', '', 0.1, 1)}
         className="mt-4 text-silver text-[18px]  leading-[30px]">
-        I’m interested in mechanical design, controls, manipulation, and systems integration for robots
+        I build intelligence into full-stack robotics for solving real-world problems. I’m interested in mechanical design, controls, manipulation, and systems integration for robots
         and autonomous systems. I’m pursuing an M.Eng. in Mechanical Engineering at UC Berkeley, with a
         focus on controls and robotics (expected May 2027). I earned a B.S. in Computer Engineering from
         Boston University with a robotics concentration and a minor in Mechanical Engineering.
