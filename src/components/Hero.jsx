@@ -1,7 +1,5 @@
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
 import { styles } from '../styles';
-import { navLinks } from '../constants';
 import { bg_pree, pree} from '../assets';
 
 const Hero = () => {
@@ -40,6 +38,7 @@ const Hero = () => {
               </span>
             </h1>
             <p className={`${styles.heroSubText} mt-2 text-eerieBlack`}>
+              Robotics Engineer <br className="sm:block hidden" />
               Mechanical Engineer <br className="sm:block hidden" />
               Computer Engineer <br className="sm:block hidden" />
             </p>

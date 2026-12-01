@@ -1,51 +1,22 @@
 import {
   bu,
   ucb,
-  cswa,
   ba,
   pds,
   tu,
-  backend,
   networking,
-  javascript,
-  reactjs,
-  tailwind,
-  nodejs,
-  git,
-  docker,
   robot,
   embed,
-  c,
-  cplusplus,
-  matlab,
-  numpy,
-  opencv,
-  python,
-  pytorch,
-  ros,
-  sql,
+  mech,
   bot,
   bueng,
-  gofr,
-  mrc,
-  pendulum,
-  linefollower,
-  alice,
   pttep,
-  ncrc,
-  ibm,
-  penguin,
-  agile,
-  docker2,
-  ds,
-  superai,
-  syseng,
-  jj,
-  invest,
-  aws,
-  startup,
-  tbp,
 } from '../assets';
+
+export const projectArchive = 'https://preespp.github.io/all-projects/';
+export const mechanicalDesign = `${projectArchive}mechanical-design/`;
+export const resumeUrl = 'https://drive.google.com/drive/folders/1NVWiKAZfAmMIgBGt0y15UDDCHoO3YYl-';
+const caseStudies = `${projectArchive}src/`;
 
 export const navLinks = [
   {
@@ -72,106 +43,28 @@ export const navLinks = [
 
 const services = [
   {
-    title: 'Software',
-    icon: backend,
-  },
-  {
-    title: 'Firmware',
-    icon: embed,
-  },
-  {
-    title: 'Robotics & AI',
+    title: 'Manipulation & Controls',
     icon: robot,
   },
   {
-    title: 'Integration',
+    title: 'Mechanical Design',
+    icon: mech,
+    iconClassName: 'invert',
+  },
+  {
+    title: 'Embedded Systems',
+    icon: embed,
+  },
+  {
+    title: 'Systems Integration',
     icon: networking,
-  },
-];
-
-const technologies = [
-  {
-    name: 'Python',
-    icon: python,
-  },
-  {
-    name: 'C++',
-    icon: cplusplus,
-  },
-  {
-    name: 'C',
-    icon: c,
-  },
-  {
-    name: 'MATLAB',
-    icon: matlab,
-  },
-  {
-    name: 'ROS',
-    icon: ros,
-  },
-  {
-    name: 'JavaScript',
-    icon: javascript,
-  },
-  {
-    name: 'React JS',
-    icon: reactjs,
-  },
-  {
-    name: 'SQL',
-    icon: sql,
-  },
-  {
-    name: 'Node JS',
-    icon: nodejs,
-  },
-  {
-    name: 'Pytorch',
-    icon: pytorch,
-  },
-  // {
-  //   name: 'Pandas',
-  //   icon: pandas,
-  // },
-  {
-    name: 'Numpy',
-    icon: numpy,
-  },
-  // {
-  //   name: 'Matplotlib',
-  //   icon: matplotlib,
-  // },
-  // {
-  //   name: 'Scikit-learn',
-  //   icon: scikit,
-  // },
-  {
-    name: 'Opencv',
-    icon: opencv,
-  },
-  // {
-  //   name: 'Mysql',
-  //   icon: mysql,
-  // },
-  // {
-  //   name: 'MongoDB',
-  //   icon: mongodb,
-  // },
-  {
-    name: 'git',
-    icon: git,
-  },
-  {
-    name: 'docker',
-    icon: docker,
   },
 ];
 
 const educations = [
   {
     school: 'University of California, Berkeley',
-    gpa: 'TBD',
+    gpa: '4.00/4.00',
     degree: 'MEng Mechanical Engineering Concentration in Control of Robotics and Autonomous Systems',
     // details: [''
     // ],
@@ -231,67 +124,32 @@ const educations = [
   },
 ];
 
-const certificate = [
-  {
-    name: 'Dassault Systèmes: Certified SolidWorks Associate (CSWA)',
-    photo: cswa
-  },
-  {
-    name: 'UPenn: Entrepreneurship 2, Aug 2025',
-    photo: startup
-  },
-  {
-    name: 'UIUC: Investment and Building Wealth, Jul 2025',
-    photo: invest
-  },
-  {
-    name: 'AWS: Software Development Practices, Jul 2025',
-    photo: aws
-  },
-  {
-    name: 'Johnson & Johnson MedTech: Robotics & Controls, Jul 2025',
-    photo: jj
-  },
-  {
-    name: 'Google Cloud: Docker, May 2025',
-    photo: docker2
-  },
-  {
-    name: 'Google: Agile Project Management, May 2025',
-    photo: agile
-  },
-  {
-    name: 'Mathworks: System Engineering, Jan 2025',
-    photo: syseng
-  },
-  // {
-  //   name: 'Tau Beta Pi: Engineering Honor Society, Nov 2024',
-  //   photo: tbp
-  // },
-  {
-    name: 'Artificial Intelligence Association of Thailand: Artificial Intelligence Examination, Feb 2024',
-    photo: superai
-  },
-  {
-    name: 'IBM: Data Science Professional Certificate, Aug 2023',
-    photo: ds
-  },
-];
-
 const experiences = [
   {
-    title: 'AI Engineer Intern',
-    company_name: 'Stealth-Stage Venture-Backed AI Startup in Cambridge, MA',
+    title: 'Physical AI Engineer Intern',
+    company_name: 'SubstrateOne',
     icon: robot,
     iconBg: '#333333',
-    date: 'May 2026 - July 2026',
+    date: 'May 2026 - Jul 2026',
     details: [
-      'Stealth, venture-backed startup, worked at the intersection of hardware-software co-design, building agentic AI and embedded tooling that applies autonomous software generation to Physical and Edge AI',
-      'Built and shipped modular, reusable Python agent skills enabling an AI agent to program and control embedded hardware, including Nordic PPK2 power profiling with GPIO read/write control on an FRDM-K64F target, and I²C tooling on Bus Pirate 6',
-      'Led end-to-end bring-up and control of an SO-101 robotic arm, trained and evaluated imitation-learning (ACT) policies with the open-source LeRobot framework, and then integrated trained policies into an agentic execution platform',
-      'Built automated tooling to measure device power consumption and evaluate power-optimization behavior; scaled the study across multiple local LLM models and prompt-usage patterns',
-      'Shipped code through a standard SWE workflow, feature branches, pull requests, and code review with multiple PRs merged into the production repository',
-      'Designed and ran live robotics demos for investors and prospective customers, produced/edited demo videos for external audiences',
+      "Led SO-101 robotic arm bring-up and calibration and delivered repeatable motion for five investor demos.",
+      "Designed servo safety constraints using torque and load feedback, trained and evaluated Action Chunking Transformer (ACT) policies in LeRobot, and integrated trained policies into an agentic execution platform.",
+      "Built four reusable Python agent skills for embedded hardware control, including FRDM-K64F GPIO, Bus Pirate 6 I²C tooling, and Nordic PPK2 power profiling.",
+      "Automated device power measurements to compare how local language models and prompting patterns affected power optimization.",
+    ],
+  },
+  {
+    title: 'Robotics Researcher',
+    company_name: 'BU Dependable Computing Laboratory',
+    icon: bueng,
+    iconBg: '#333333',
+    date: 'Mar 2024 - Dec 2024',
+    details: [
+      "Developed Python and ROS control and feedback software for coordinated autonomous vehicles in a five-person research group.",
+      "Tested intersection and merging behavior on physical robots using OptiTrack motion capture and validated the software with hardware-in-the-loop simulation in CARLA.",
+      "Contributed to the UROP collaboration between the Dependable Computing and CODES laboratories and unit-tested the priority queues that managed traffic zones.",
+      "Implemented autonomous robot arm control in Python and ROS and troubleshot the gripper hardware.",
+      "Visualized LiDAR data in Matplotlib to prepare for research data collection.",
     ],
   },
   {
@@ -300,71 +158,61 @@ const experiences = [
     icon: bueng,
     iconBg: '#333333',
     date: 'Jan 2026 - May 2026',
-    details: ['ENG EC 444 Smart and Connected Systems; Professor Eshed Ohn-Bar (Spring 2026)',
-      'Assisted and provided support to students during lectures and labs with embedded and smart connected systems, including microcontrollers, real-time OS concepts, IoT fundamentals, low-level firmware, and hardware integration issues (e.g., ESP-IDF, sensor interfacing, I²C/SPI/UART)',
-      'Developed a Python-based script for student use with AgileX LIMO robot platforms, integrating control interfaces with IMU and LiDAR sensors, and enabling real-time communication via MQTT with Motion Capture (Motive) systems in RASTICs for coordinated localization and experimentation'
+    details: [
+      "Supported ENG EC 444 Smart and Connected Systems lectures and labs in microcontroller programming, real-time operating systems, and IoT.",
+      "Helped students debug ESP-IDF firmware, sensor interfaces, and I²C, SPI, and UART communication.",
+      "Built Python tooling for AgileX LIMO robots that connected IMU and LiDAR data with the lab’s Motive motion capture system over MQTT.",
     ],
-  },
-  {
-    title: 'Researcher',
-    company_name: 'Multimedia Communication Laboratory',
-    icon: bueng,
-    iconBg: '#333333',
-    date: 'Oct 2025 - Jan 2026',
-    details: ['Multimedia Communication Lab, Professor Thomas Little, UROP Fall 2025',
-      'High accuracy vehicular positioning with Ultra-Wideband localization and LiDAR',
-      'Research about the sensor fusion between Ultra-Wideband and LiDAR for indoor positioning using an Autonomous Vehicle as a testbed',
-      'Developed a C++ script with ROS2 for control of an autonomous vehicle and sensor fusion in NVIDIA Jetson Nano'
-    ],
-  },
-  {
-    title: 'Software Engineer Intern',
-    company_name: 'PTT Exploration and Production Public Company Limited (PTTEP)',
-    icon: pttep,
-    iconBg: '#333333',
-    date: 'May 2025 - Jul 2025',
-    details: ['Developed a multi-agent AI system leveraging OCR, Google Gemini, and Vertex AI to automate complex shoreline documents reading, summarizing, splitting, and metadata generation for a centralized data center, potentially saving the cost of outsourcing human effort over $7M for 1.5M documents (78%)',
-      'Built multiple frontend interfaces for user interaction with a Flask web application with a RESTful API, HTML/CSS/JavaScript',
-      'Engineered a multithreaded task execution layer using ThreadPoolExecutor to parallelize tasks across CPU cores, optimizing system resources and tokens, and speeding up processing time by 82%',
-      'Researched and implemented performance enhancements for LLMs, such as few-shot learning and prompt engineering, with a focus on Retrieval-Augmented Generation (RAG), leveraging FAISS and designing custom retrieval pipelines',
-      'Developed a Robotic Process Automation using Python, SharePoint API, and Selenium to scrape, download, and upload documents from/to a secure server, reducing the complexity and time of workflow by 75%'],
   },
   {
     title: 'Robotics Researcher',
-    company_name: 'Dependable Computing Laboratory',
+    company_name: 'BU Multimedia Communication Laboratory',
     icon: bueng,
     iconBg: '#333333',
-    date: 'Mar 2024 - Dec 2024',
-    details: ['Dependable Computing Laboratory, Professor Wenchao Li',
-    'Implemented Python scripts with ROS for autonomous control with a Robotics Arm and troubleshooting hardware gripper',
-    'Developed and optimized Python code with ROS in Linux for control and feedback algorithms with PhD candidates to advance multi-agent Safe and Connected Autonomous Vehicles for Smart Cities with 5 researchers',
-    'Hardware-in-the-loop Simulation for multi-agent self-driving vehicles in CARLA [Funded by Undergraduate Research Opportunity Program (UROP)] Co-Research Projects with CODES Laboratory, Professor Christos Cassandras',
-    'Performed Hardware Testing for Control Systems and Real-time Coordination between multiple robots with Optitrack Motion Capture in Python and ROS to ensure safe travel of all vehicles in an intersection and merging map',
-    'Unit Tested algorithms that update the Priority Queue of different zones of the map',
-    'Researched on LIDAR camera to visualize data on Matplotlib and prepare data collection for Deep Learning model training'],
+    date: 'Oct 2025 - Jan 2026',
+    details: [
+      "Investigated indoor vehicle localization by combining ultra-wideband ranging with LiDAR on an autonomous vehicle testbed.",
+      "Developed C++ and ROS 2 tooling on an NVIDIA Jetson Nano for vehicle control and sensor integration.",
+      "Conducted this Fall 2025 UROP research with Professor Thomas Little.",
+    ],
   },
   {
     title: 'Software Engineer Intern',
+    company_name: 'PTTEP',
+    icon: pttep,
+    iconBg: '#333333',
+    date: 'May 2025 - Jul 2025',
+    details: [
+      "Built an OCR and AI workflow using Gemini and Vertex AI to read shoreline documents, split and summarize them, and generate metadata for a centralized repository.",
+      "Created a Flask interface and REST API, then parallelized document processing with ThreadPoolExecutor for a reported 82% processing-time improvement.",
+      "Evaluated few-shot prompting and developed FAISS-backed retrieval workflows for the document processing system.",
+      "Automated SharePoint document transfers with Python and Selenium, reducing the reported workflow time by 75%.",
+      "Estimated more than $7 million in potential outsourcing savings if the document pipeline were applied to 1.5 million records.",
+    ],
+  },
+  {
+    title: 'Automation Engineer Intern',
     company_name: 'Bank of Thailand Note Printing Works',
     icon: bot,
     iconBg: '#333333',
     date: 'May 2024 - Jul 2024',
-    details: ['Engineered a Computer Vision solution, training Deep Learning (ResNet101) and Machine Learning (Multi-class classification) for defect classification in OpenCV, Scikit-learn, Pytorch, and Python, increasing model accuracy from 68.23% to 85.67%, particularly improving one of the defect-type accuracy from 5.3% to 84.45%',
-    'Systematized Python with Shell Script to implement AI via cronjobs, improving defect-report wait time from 5 days to 1 hour',
-    'Researched process engineering and AGV, applying Lean Manufacturing for new Industrial Plant Planning, and optimizing the production storage with a 200% increase, designing the Robot Path Planning that will increase product transfer by 33.28%',
-    'Assisting Senior Engineer in process flows and training sessions for new machinery, bridging language barriers between German instructors from the vendor and Thai technicians'],
+    details: [
+      "Trained ResNet101 and multiclass models for banknote defect classification. Evaluation accuracy improved from 68.23% to 85.67%, with one defect category improving from 5.3% to 84.45%.",
+      "Automated the model and reporting workflow with Python and shell scripts, reducing report turnaround from five days to one hour.",
+      "Applied lean manufacturing methods to a plant layout and evaluated automated guided vehicle routes for material transfer.",
+      "Supported machinery training and helped communicate between German vendor instructors and Thai technicians.",
+    ],
   },
   {
-    title: 'Teaching Assistant',
+    title: 'Engineering: Hands-On Teaching Assistant',
     company_name: 'BU College of Engineering',
     icon: bueng,
     iconBg: '#333333',
     date: 'Jan 2024 - May 2024',
     details: [
-      'ENG EK 131 Engineering: Hands-on; Professor Ousama A`amar, Professor Christine Mulvey, Professor Kenneth Sebesta',
-      'Instructed over 400 students during lectures and office hours in CAD, Product Assembly, Product Design, 3D Printing, Circuit, Microcontroller Programming, Machining and Mechanical Drawing',
-      'Hosted 3-hour weekly office hour to provide guidance students in weekly assignment, CAD, Product Design, 3D Printing, Microcontroller Programming, Machining and Mechanical Drawing, circuit wiring and final product assembly',
-      'Provided technical support and troubleshooting expertise for 3D printers and Engineering tools in the workspace, contributing to a seamless learning experience in engineering disciplines',
+      "Supported more than 400 students in ENG EK 131 Engineering: Hands-On through lectures and weekly office hours.",
+      "Helped students with CAD, product design and assembly, 3D printing, machining, engineering drawings, soldering, and microcontroller programming.",
+      "Troubleshot 3D printers and maintained shared engineering tools in the teaching lab.",
     ],
   },
 ];
@@ -372,81 +220,35 @@ const experiences = [
 const projects = [
   {
     id: 'project-1',
-    name: 'GOFR: Grocery Operational Fulfillment Robot (SICK $10K Challenge 2025-26 Finalist)',
-    description:
-      'An autonomous grocery-assistance robot that combines AI, perception, and robotic manipulation to support store restocking and customer shopping. I contributed to the system architecture, ROS2-based autonomy, full-stack order workflows, and hardware-software integration across sensing and arm control.',
-    image: gofr,
+    name: 'GOFR Grocery Robot',
+    description: 'Led sensing and manipulation integration, calibrated the ViperX 300S arm, and designed mounts for collision-sensing hardware. SICK $10K Challenge finalist.',
+    image: '/projects/gofr.webp',
     repo: 'https://github.com/preespp/EC463_Team_21_Grocery_Robot',
-    demo: 'https://www.youtube.com/watch?v=yoCo3-0eruo',
+    caseStudy: `${caseStudies}gofr/`,
   },
   {
     id: 'project-2',
-    name: 'Mar Rovers',
-    description: 'Under BU Mars Rover Club, we built to rover to University Rover Challenge in Utah, '+
-    'I am in Software, Robotics, and Electrical subteam developing firmware with NVIDIA Jetson for GPS and Dynamixel motors for Robotics Arm'+
-    'And, I was Electrical Lead during Jan - May 2025',
-    image: mrc,
+    name: 'BU Mars Rover',
+    description: 'Designed and prototyped arm components including the gripper and casing. Led electrical integration across power distribution, wiring, and load testing.',
+    image: '/projects/rover-2025.webp',
     repo: 'https://github.com/BUMRC',
-    demo: 'https://www.youtube.com/watch?v=yFyZpHNn1oE&t=18s',
+    caseStudy: `${caseStudies}bumrc/`,
   },
   {
     id: 'project-3',
-    name: 'Robotics Arm Manipulation System (NCRC 2026 at Harvard University)',
-    description: 'An open-source low-cost robotic manipulation platform that combines real-time object detection, multi-camera perception, and 6-DOF arm control. This work led to a paper accepted to the National Collegiate Research Conference (NCRC) 2026 at Harvard University.',
-    image: ncrc,
+    name: 'Robot Manipulation',
+    description: 'Built a multi-camera LeRobot test setup and 3D-printed camera mounts. Vision-augmented Diffusion Policy achieved 50% pick-and-place success in Isaac Sim.',
+    image: '/projects/manipulation.webp',
     repo: 'https://github.com/preespp/augment-robot-arm-yolo-vla',
-    demo: 'https://www.youtube.com/watch?v=-n9ZhXqO-Go',
+    caseStudy: `${caseStudies}open_source_robotic_manipulation_system/`,
   },
   {
     id: 'project-4',
-    name: 'Inverted Pendulum Stability Using Linear Motion (Control Systems)',
-    description:
-      'A Python simulation framework for stabilizing an inverted pendulum on a cart: PID stabilization and energy-based swing-up control across both linearized and nonlinear dynamics, with fourth-order Runge-Kutta (RK4) integration, real-time animation, and a prototype web interface for interactive tuning.',
-    image: pendulum,
-    repo: 'https://github.com/preespp/Pendulum_Control',
-    demo: 'https://preespp.github.io/all-projects/src/inverted_pendulum/index.html',
+    name: 'Boston Dynamics Spot',
+    description: 'Integrated waypoint navigation and configured RTK GPS on Spot for autonomous methane surveys in my UC Berkeley M.Eng. capstone.',
+    image: '/projects/spot.webp',
+    caseStudy: `${caseStudies}spot_methane_mapping/`,
   },
 ];
 
-const projects2 = [
-  {
-    id: 'project-5',
-    name: 'ALICE: AI Life Improvement & Care Expert (MakeMIT x Harvard 2026) ',
-    description: 'A local-first AI smart pill dispenser designed to help people manage multiple medications safely at home. '+
-    'ALICE combines face recognition, guided dispensing, and contextual health support in a more private and practical home-care device.'+
-    'I was responsible for Backend API development, API research and Gemini API development along with low-level hardware integration with ESP32 and optimization for real-time performance.',
-    image: alice,
-    repo: 'https://github.com/preespp/MakeMIT_2026_Team7',
-    demo: 'https://devpost.com/software/smart-ai-medical-home-device-something?_gl=1*ljrr9p*_gcl_au*MTgwMzIwMjMwMS4xNzcxNzE5NzY3*_ga*MTUwNzk4MzYzNS4xNzcxNzE5NzY3*_ga_0YHJK3Y10M*czE3NzQ5MjU5NDQkbzkkZzEkdDE3NzQ5MjU5NjAkajQ0JGwwJGgw',
-  },
-  {
-    id: 'project-6',
-    name: 'Embedded Systems Development',
-    description:
-      'A custom Linux distribution for the BeagleBone Black (ARMv7), including compiling the Linux kernel, configuring BusyBox, and emulating using QEMU'+
-      ', and kernel-level traffic light control system ',
-    image: penguin,
-    repo: 'https://github.com/preespp/Embedded-Systems-Lab-HW',
-    demo: 'https://drive.google.com/file/d/1kwGrEP8c6AS66bYDmtlPtbsgqo9t-cVz/view',
-  },  
-  {
-    id: 'project-7',
-    name: 'Extending Site Reliability Engineering Fault Mechanisms within ITBench',
-    description: 'This project is under IBM Engineers Mentorship.'+
-    'An open-source research project focused on making AI-agent benchmarking more realistic for site reliability engineering tasks. I helped extend ITBench with cloud-inspired fault scenarios for Kubernetes microservices using observability and infrastructure tools such as Docker, Prometheus, Jaeger, and OpenTelemetry.',
-    image: ibm,
-    repo: 'https://github.com/itbench-hub/ITBench-Scenarios',
-    demo: 'https://github.com/EC528-Fall-2025/XFault-ITBench',
-  },
-  {
-    id: 'project-8',
-    name: '2-Wheel Line Follower Robot (ROS2)',
-    description:
-      'A two-wheel robot on a Libre single-board computer built for my robotics class: ROS2 nodes and topics in Python for camera image processing, a custom dashboard, motor configuration, a kinematics model, and PID tuning — integrated into a complete line-following robot.',
-    image: linefollower,
-    demo: 'https://preespp.github.io/all-projects/src/line_follower_robot/index.html',
-  },
-
-];
-
-export { services, technologies, experiences, educations, projects, projects2, certificate };
+export { services, experiences, educations, projects };

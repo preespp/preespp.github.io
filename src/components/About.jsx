@@ -1,11 +1,10 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { styles } from '../styles';
 import { services } from '../constants';
 import { fadeIn, textVariant } from '../utils/motion';
 import { SectionWrapper } from '../hoc';
 
-const ServiceCard = ({ index, title, icon }) => {
+const ServiceCard = ({ index, title, icon, iconClassName = '' }) => {
   return (
     <motion.div
       variants={fadeIn('right', 'spring', 0.5 * index, 0.75)}
@@ -17,7 +16,7 @@ const ServiceCard = ({ index, title, icon }) => {
           speed: 450,
         }}
         className="bg-jetLight rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col">
-        <img src={icon} alt={title} className="w-16 h-16 object-contain" />
+        <img src={icon} alt={title} className={`w-16 h-16 object-contain ${iconClassName}`} />
         <h3 className="text-taupe text-[18px] font-bold text-center">
           {title}
         </h3>
@@ -30,43 +29,43 @@ const About = () => {
   return (
     <div className="-mt-[6rem]">
       <motion.div variants={textVariant()}>
-        <p className={styles.sectionSubText}>From the bottom of my heart</p>
-        <h2 className={styles.sectionHeadText}>My Spark in Engineering</h2>
+        <p className={`${styles.sectionSubTextLight} !text-silver`}>Robotics &amp; Mechatronics</p>
+        <h2 className={styles.sectionHeadTextLight}>About Me</h2>
       </motion.div>
 
       <motion.p
         variants={fadeIn('', '', 0.1, 1)}
-        className="mt-4 text-taupe text-[18px]  leading-[30px]">
-        {/* Fast forward to  */}
-        My passion in Engineering started during my freshman year, while still unsure about the career path, a hands-on engineering class made the spark became something real.  As I learned design skills, built circuits, performed firmware programming, 
-        and integrated components together for a product to come to life, I realized I could actually make this room temperature monitor box. <span style={{ color: 'blue' }}>Engineering wasn't just imagination anymore; it became reality. </span>
-        That project might be a beginner-level engineering project for someone but for me, it's a small step for my inner child to keep moving forward to something bigger in engineering as a grown man.
+        className="mt-4 text-silver text-[18px]  leading-[30px]">
+        I’m interested in mechanical design, controls, manipulation, and systems integration for robots
+        and autonomous systems. I’m pursuing an M.Eng. in Mechanical Engineering at UC Berkeley, with a
+        focus on controls and robotics (expected May 2027). I earned a B.S. in Computer Engineering from
+        Boston University with a robotics concentration and a minor in Mechanical Engineering.
       </motion.p>
 
       <motion.p
         variants={fadeIn('', '', 0.1, 1)}
-        className="mt-4 text-taupe text-[18px]  leading-[30px]">
-        That excitement grew even more when I joined BU Mars Rover Club the next year. I worked with a team of talented friends who shared the same passion for innovation. Together, we dove into all aspects of robotics, mechanical design, 
-        embedded systems, power systems, autonomy and life science. Facing technical challenges and working alongside friends from diverse backgrounds helped me grow as an engineer. 
-        I truly believe that no matter what challenges you've faced, or when you started your journey in engineering, passion will always drive you to push your limits <span style={{ color: 'blue' }}>to become a better engineer. </span>
-        My motivation now goes beyond childhood wonder. I see robotics and autonomous systems as inevitable advancements that will transform how we live from healthcare to space exploration, from agriculture to manufacturing, and from special events to everyday convenience. 
-        My goal is to <span style={{ color: 'blue' }}>contribute to a future</span> where intelligent systems enhance human capabilities, improve life & safety, and expand what's possible for future humanity.
+        className="mt-4 text-silver text-[18px]  leading-[30px]">
+        I’m integrating Boston Dynamics Spot for autonomous methane sensing in a Berkeley Civil and Environmental
+        Engineering capstone. At BU, I helped build GOFR, an autonomous grocery robot and SICK $10K Challenge
+        finalist presented at the Capstone Design Conference. Our open-source system paired YOLOv8 with 6-DOF
+        arms and evaluated behavior cloning in Isaac Sim (NCRC 2026 at Harvard). Our Coin Collector Robot won
+        the 2025 BU Robotics Hackathon.
       </motion.p>
 
       <motion.p
         variants={fadeIn('', '', 0.1, 1)}
-        className="mt-4 text-taupe text-[18px]  leading-[30px]">
-        While being an expert in software, with my interdisciplinary background, I can bridge hardware and software to design, integrate and engineer end-to-end systems from embedded firmware to high-level autonomy.
-        Even though I am interested in <span style={{ color: 'blue' }}>Technology, Robotics, Automotive and MedTech</span> industies, I am open to new fields as I believe I can do several things, tackle challenges and expand new horizons.
+        className="mt-4 text-silver text-[18px]  leading-[30px]">
+        For BU Mars Rover, I designed and prototyped arm components and led electrical integration.
+        I design parts in CAD, prototype them with machining and 3D printing, and assemble and test
+        electromechanical systems. I’m a Certified SOLIDWORKS Associate (CSWA).
       </motion.p>
 
       <motion.p
         variants={fadeIn('', '', 0.1, 1)}
-        className="mt-4 text-taupe text-[18px]  leading-[30px]">
-        Now, having completed my B.S. in Computer Engineering, with a minor in Mechanical Engineering and a concentration in Robotics at Boston University, I am pursuing my M.Eng. in Mechanical Engineering with a concentration in Control of Robotics and Autonomous Systems at UC Berkeley.
-        I've already put my passion into action through my work in robotics research, software engineer internship, hardware hackathon, and various projects.
-        These experiences have made me grow as an engineer and as a person.
-        I am thrilled to dedicate my life as an engineer and look forward to the future opportunities to provide solution to <span style={{ color: 'blue' }}>improve people's life with software, robotics and autonomous systems</span> across all communities.
+        className="mt-4 text-silver text-[18px]  leading-[30px]">
+        My three internships covered AI for hardware at a stealth-stage, venture-backed startup, multi-agent
+        document processing at PTT Exploration &amp; Production with about $7 million in projected savings across
+        1.5 million documents, and banknote defect classification at the Bank of Thailand’s Note Printing Works.
       </motion.p>
 
       <div className="mt-20 flex flex-wrap gap-10">

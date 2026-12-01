@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import {
   VerticalTimeline,
   VerticalTimelineElement,
@@ -6,17 +5,12 @@ import {
 import { motion } from 'framer-motion';
 import 'react-vertical-timeline-component/style.min.css';
 import { styles } from '../styles';
-import { experiences } from '../constants';
+import { experiences, resumeUrl } from '../constants';
 import { SectionWrapper } from '../hoc';
 import { download, downloadHover, resume } from '../assets';
 import { textVariant } from '../utils/motion';
 
 const ExperienceCard = ({ experience }) => {
-  const [detailsVisible, setDetailsVisible] = useState(false);
-
-  const toggleDetails = () => {
-    setDetailsVisible(!detailsVisible);
-  };
   return (
   <VerticalTimelineElement
     contentStyle={{
@@ -120,7 +114,7 @@ const Experience = () => {
               ease-in-out"
               onClick={() =>
                 window.open(
-                  'https://drive.google.com/drive/folders/1NVWiKAZfAmMIgBGt0y15UDDCHoO3YYl-?usp=sharing',
+                  resumeUrl,
                   '_blank'
                 )
               }
@@ -134,7 +128,7 @@ const Experience = () => {
                   .querySelector('.download-btn')
                   .setAttribute('src', download);
               }}>
-              RESUME + Transcript
+              RESUME
               <img
                 src={download}
                 alt="download"

@@ -1,9 +1,9 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { SectionWrapper } from '../hoc';
 import { styles } from '../styles';
 import { github, pineapple, pineappleHover } from '../assets';
-import { projects, projects2 } from '../constants';
+import { projectArchive, projects } from '../constants';
 import { fadeIn, textVariant, staggerContainer } from '../utils/motion';
 
 const ProjectCard = ({
@@ -12,7 +12,7 @@ const ProjectCard = ({
   description,
   image,
   repo,
-  demo,
+  caseStudy,
   index,
   active,
   handleClick,
@@ -76,8 +76,8 @@ const ProjectCard = ({
               {description}
             </p>
 
-            {/* Live Demo Button */}
-            {demo && (
+            {/* Case study link */}
+            {caseStudy && (
               <button
                 className="live-demo flex justify-between 
                 sm:text-[16px] text-[14px] text-timberWolf 
@@ -87,7 +87,7 @@ const ProjectCard = ({
                 sm:mt-[22px] mt-[16px] hover:bg-battleGray 
                 hover:text-eerieBlack transition duration-[0.2s] 
                 ease-in-out"
-                onClick={() => window.open(demo, '_blank')}
+                onClick={() => window.open(caseStudy, '_blank', 'noopener,noreferrer')}
                 onMouseOver={() => {
                   document
                     .querySelector('.btn-icon')
@@ -105,7 +105,7 @@ const ProjectCard = ({
                   className="btn-icon sm:w-[34px] sm:h-[34px] 
                     w-[30px] h-[30px] object-contain"
                 />
-                LIVE DEMO
+                CASE STUDY
               </button>
             )}
           </div>
@@ -121,7 +121,7 @@ const Projects = () => {
   return (
     <div className="-mt-[6rem]">
       <motion.div variants={textVariant()}>
-        <p className={`${styles.sectionSubText} `}>Stuff I always enjoy</p>
+        <p className={`${styles.sectionSubText} `}>Selected work</p>
         <h2 className={`${styles.sectionHeadTextLight}`}>Projects</h2>
       </motion.div>
 
@@ -129,9 +129,8 @@ const Projects = () => {
         <motion.p
           variants={fadeIn('', '', 0.1, 1)}
           className="mt-4 text-taupe text-[18px] leading-[30px]">
-          These projects reflected how I would like to contribute my engineering skills to real-world applications in Robotics, Smart Device, and Software Development.
-          Below are sample of 8 projects that I have tackled as an individual and as a team. 
-          Feel free to check out other projects by clicking View All Projects button below.
+          Sample projects. Browse the portfolio below for othe projects in Robotics, Software, Smart Devices, 
+          CAD, Mechanical, and individual components.
         </motion.p>
       </div>
 
@@ -153,28 +152,10 @@ const Projects = () => {
         </div>
       </motion.div>
 
-      <motion.div
-        variants={staggerContainer()}
-        initial="show"
-        animate="show"
-        className={`${styles.innerWidth} mx-auto flex flex-col`}>
-        <div className="mt-[18px] flex lg:flex-row flex-col min-h-[70vh] gap-5">
-          {projects2.map((project, index) => (
-            <ProjectCard
-              key={project.id}
-              index={index}
-              {...project}
-              active={active}
-              handleClick={setActive}
-            />
-          ))}
-        </div>
-      </motion.div>
-
       <div className="w-full flex justify-center items-center">
         <motion.a
           variants={fadeIn('', '', 0.1, 1)}
-          href="https://preespp.github.io/all-projects/"
+          href={projectArchive}
           className="mt-4 text-center text-timberWolf font-bold py-3 px-6 
                     rounded-lg bg-taupe hover:bg-gray-800 transition-all 
                     duration-300 text-[18px] leading-[30px]"
