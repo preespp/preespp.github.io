@@ -20,16 +20,16 @@ const caseStudies = `${projectArchive}src/`;
 
 export const navLinks = [
   {
-    id: 'about',
-    title: 'About',
-  },
-  {
     id: 'projects',
     title: 'Projects',
   },
   {
     id: 'experience',
     title: 'Experience',
+  },
+  {
+    id: 'about',
+    title: 'About',
   },
   {
     id: 'education',
@@ -228,11 +228,10 @@ const projects = [
   },
   {
     id: 'project-2',
-    name: 'BU Mars Rover',
-    description: 'Designed and prototyped arm components including the gripper and casing. Led electrical integration across power distribution, wiring, and load testing.',
-    image: '/projects/rover-2025.webp',
-    repo: 'https://github.com/BUMRC',
-    caseStudy: `${caseStudies}bumrc/`,
+    name: 'Autonomous Boat Docking MPC',
+    description: 'Modeled wind loads and ran the robustness study for a UC Berkeley nonlinear docking controller. The final controller passed 73 of 85 simulated harbor dockings.',
+    image: '/projects/boat-docking.webp',
+    caseStudy: `${caseStudies}boat_docking_mpc/`,
   },
   {
     id: 'project-3',
@@ -248,6 +247,14 @@ const projects = [
     description: 'Integrated waypoint navigation and configured RTK GPS on Spot for autonomous methane surveys in my UC Berkeley M.Eng. capstone.',
     image: '/projects/spot.webp',
     caseStudy: `${caseStudies}spot_methane_mapping/`,
+  },
+  {
+    id: 'project-5',
+    name: 'BU Mars Rover',
+    description: 'Designed and prototyped arm components including the gripper and casing. Led electrical integration across power distribution, wiring, and load testing.',
+    image: '/projects/rover-2025.webp',
+    repo: 'https://github.com/BUMRC',
+    caseStudy: `${caseStudies}bumrc/`,
   },
 ];
 

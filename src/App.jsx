@@ -18,10 +18,6 @@ const App = () => {
           <Hero />
         </div>
 
-        <div className="bg-about-photo bg-cover bg-center bg-no-repeat">
-          <About />
-        </div>
-
         <div className="bg-center">
           <Projects />
         </div>
@@ -30,6 +26,10 @@ const App = () => {
           <div className="bg-experienceLight bg-cover bg-center bg-no-repeat rounded-tl-[150px] rounded-br-[130px]">
             <Experience />
           </div>
+        </div>
+
+        <div className="bg-about-photo bg-cover bg-center bg-no-repeat">
+          <About />
         </div>
 
         <div className="bg-about bg-cover bg-center bg-no-repeat">
